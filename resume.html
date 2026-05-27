@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utkarsh Raj - Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #2563eb;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-dark);
+      background-color: #f8fafc;
+      line-height: 1.5;
+      padding: 40px 20px;
+    }
+    
+    .resume-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      position: relative;
+    }
+    
+    header {
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+    }
+    
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      letter-spacing: -0.025em;
+      margin-bottom: 8px;
+    }
+    
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    
+    .contact-info a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+    
+    .contact-separator {
+      color: #cbd5e1;
+    }
+    
+    section {
+      margin-bottom: 20px;
+    }
+    
+    h2 {
+      font-size: 16px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    
+    .summary-text {
+      font-size: 14.5px;
+      color: #334155;
+    }
+    
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      font-size: 14px;
+    }
+    
+    .skill-item strong {
+      color: #334155;
+    }
+    
+    .skill-item span {
+      color: var(--text-dark);
+    }
+    
+    .experience-item, .education-item {
+      margin-bottom: 15px;
+    }
+    
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-weight: 600;
+      font-size: 15px;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+    
+    .item-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    
+    .item-details {
+      list-style-type: disc;
+      margin-left: 20px;
+      font-size: 14px;
+      color: #334155;
+    }
+    
+    .item-details li {
+      margin-bottom: 4px;
+    }
+    
+    .certifications-list, .achievements-list {
+      list-style-type: disc;
+      margin-left: 20px;
+      font-size: 14px;
+      color: #334155;
+    }
+    
+    .certifications-list li, .achievements-list li {
+      margin-bottom: 4px;
+    }
+    
+    .actions-bar {
+      max-width: 800px;
+      margin: 0 auto 15px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .back-btn, .print-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      font-size: 14px;
+      font-weight: 500;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+    }
+    
+    .back-btn {
+      color: var(--text-muted);
+      background-color: transparent;
+      border: 1px solid var(--border);
+    }
+    
+    .back-btn:hover {
+      background-color: #f1f5f9;
+      color: var(--text-dark);
+    }
+    
+    .print-btn {
+      color: #ffffff;
+      background-color: var(--primary);
+      border: none;
+    }
+    
+    .print-btn:hover {
+      background-color: #1d4ed8;
+    }
+    
+    @media print {
+      body {
+        background-color: #ffffff;
+        padding: 0;
+      }
+      
+      .resume-container {
+        box-shadow: none;
+        padding: 0;
+        margin: 0;
+        max-width: 100%;
+      }
+      
+      .actions-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="actions-bar">
+    <a href="index.html" class="back-btn">
+      ← Back to Portfolio
+    </a>
+    <button onclick="window.print()" class="print-btn">
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <div class="resume-container">
+    <header>
+      <h1>UTKARSH RAJ</h1>
+      <div class="contact-info">
+        <span>Muzaffarpur, Bihar</span>
+        <span class="contact-separator">|</span>
+        <span>+91-9199645061</span>
+        <span class="contact-separator">|</span>
+        <a href="mailto:utkarshraj152006@gmail.com">utkarshraj152006@gmail.com</a>
+        <span class="contact-separator">|</span>
+        <a href="https://www.linkedin.com/in/utkarsh-raj-467491321" target="_blank">linkedin.com/in/utkarsh-raj-467491321</a>
+        <span class="contact-separator">|</span>
+        <a href="https://github.com/mr-utkarsh-git" target="_blank">github.com/mr-utkarsh-git</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary-text">
+        Computer Science Engineering student (B.Tech) building full-stack web applications and API solutions. Skilled in Java, Python, MySQL, and cloud integrations (Azure, GCP). Passionate about applying Data Structures and Algorithms to solve complex backend challenges.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="education-item">
+        <div class="item-header">
+          <span>Maharishi Markandeshwar (Deemed to be University)</span>
+          <span>Haryana</span>
+        </div>
+        <div class="item-sub">
+          <span>Bachelor of Technology (B.Tech) in Computer Science Engineering</span>
+          <span>2024 — 2028</span>
+        </div>
+        <p class="summary-text" style="font-size: 14px; color: #475569;">
+          Current Year: 3rd Year | CGPA: 7.22
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <strong>Programming Languages:</strong> <span>Java, Python, SQL</span>
+        </div>
+        <div class="skill-item">
+          <strong>Web Technologies:</strong> <span>HTML, CSS, JavaScript</span>
+        </div>
+        <div class="skill-item">
+          <strong>Database:</strong> <span>MySQL</span>
+        </div>
+        <div class="skill-item">
+          <strong>Developer Tools:</strong> <span>VS Code</span>
+        </div>
+        <div class="skill-item" style="grid-column: span 2;">
+          <strong>Core Concepts:</strong> <span>Data Structures & Algorithms, Object-Oriented Programming</span>
+        </div>
+        <div class="skill-item" style="grid-column: span 2;">
+          <strong>Soft Skills:</strong> <span>Problem Solving, Leadership, Teamwork, Time Management</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      
+      <div class="experience-item">
+        <div class="item-header">
+          <span>Java-Based Task Management REST API</span>
+          <span>Spring Boot & MySQL</span>
+        </div>
+        <div class="item-sub">
+          <span>Backend Developer</span>
+          <span>Java, Spring Boot, MySQL, Postman</span>
+        </div>
+        <ul class="item-details">
+          <li>Developed a RESTful backend API to manage user tasks, supporting full CRUD (Create, Read, Update, Delete) functionality.</li>
+          <li>Engineered a robust database schema using MySQL to store user data and task deadlines, ensuring efficient data retrieval.</li>
+          <li>Tested and validated API endpoints using Postman to guarantee secure request handling and proper error management.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item">
+        <div class="item-header">
+          <span>Cloud-Based AI Image Classifier</span>
+          <span>Python & Azure AI</span>
+        </div>
+        <div class="item-sub">
+          <span>Full-Stack Developer</span>
+          <span>Python, Azure Custom Vision, HTML/CSS/JS</span>
+        </div>
+        <ul class="item-details">
+          <li>Built a web-based application allowing users to upload images for real-time AI classification and analysis.</li>
+          <li>Integrated the Azure AI Custom Vision API to process images and return accurate, categorized results to the frontend.</li>
+          <li>Designed a responsive and clean user interface using HTML, CSS, and JavaScript to seamlessly connect with the Python backend.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul class="certifications-list">
+        <li><strong>Tata Group & Forage:</strong> GenAI Powered Data Analytics Job Simulation</li>
+        <li><strong>Deloitte Australia & Forage:</strong> Technology Job Simulation</li>
+        <li><strong>Microsoft:</strong> Create Vision Models with Azure AI Custom Vision</li>
+        <li><strong>Cisco Networking Academy:</strong> Introduction to Cybersecurity</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Achievements & Activities</h2>
+      <ul class="achievements-list">
+        <li><strong>Student Organizer, Universumm National Youth Festival:</strong> Coordinated logistics, managed student teams, and ensured the successful execution of large-scale university events.</li>
+      </ul>
+    </section>
+  </div>
+
+</body>
+</html>

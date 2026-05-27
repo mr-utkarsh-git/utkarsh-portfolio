@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utkarsh Raj | Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Utkarsh Raj, a B.Tech Computer Science Engineering student specializing in full-stack web development, backend REST APIs (Java, Spring Boot), cloud integrations (Azure, GCP), and problem-solving.">
+  <meta name="keywords" content="Utkarsh Raj, Portfolio, Computer Science, Java, Spring Boot, Python, Azure, GCP, Developer, Muzaffarpur, B.Tech CSE">
+  <meta name="author" content="Utkarsh Raj">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Canvas Particle Animation -->
+  <canvas id="canvas-particles"></canvas>
+  
+  <!-- Aurora Background drift blobs -->
+  <div class="aurora-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Mouse Spotlight Overlay -->
+  <div class="spotlight"></div>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="container nav-container">
+      <a href="#home" class="logo">UtkarshRaj</a>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+      
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="hero-greeting">HELLO WORLD, I'M</span>
+          <h1 class="hero-name">UTKARSH RAJ</h1>
+          <div class="hero-role-container">
+            <span class="hero-role"></span><span class="cursor"></span>
+          </div>
+          <p class="hero-summary">
+            A passionate Computer Science Engineering student building full-stack web applications and API solutions. I specialize in backend development using Java and Python, cloud integrations (Azure, GCP), and applying core algorithms to solve complex challenges.
+          </p>
+          <div class="hero-btns">
+            <a href="resume.html" class="btn btn-primary" id="btn-resume">
+              <!-- Resume/Download SVG Icon -->
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              View & Download Resume
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/utkarsh-raj-467491321" target="_blank" class="social-link" aria-label="LinkedIn">
+              <!-- LinkedIn SVG -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://github.com/mr-utkarsh-git" target="_blank" class="social-link" aria-label="GitHub">
+              <!-- GitHub SVG -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <a href="mailto:utkarshraj152006@gmail.com" class="social-link" aria-label="Email">
+              <!-- Mail SVG -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </a>
+            <a href="tel:+919199645061" class="social-link" aria-label="Phone">
+              <!-- Phone SVG -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-photo-wrapper">
+          <div class="photo-glow-effect"></div>
+          <div class="photo-border-container">
+            <div class="photo-inner">
+              <img src="profile.jpg" alt="Utkarsh Raj">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="glass-card">
+            <div class="about-summary">
+              <p>
+                Hello! I am <strong>Utkarsh Raj</strong>, currently a 3rd-year B.Tech student in Computer Science Engineering at <strong>Maharishi Markandeshwar (Deemed to be University)</strong>, Haryana.
+              </p>
+              <p>
+                My programming journey revolves around developing secure, robust, and scalable backend applications. I enjoy optimizing logic and databases to create seamless user experiences. With strong fundamentals in Object-Oriented Programming (OOP) and Data Structures & Algorithms, I aim to build systems that solve real-world problems effectively.
+              </p>
+              <p>
+                Currently, I am looking for software engineering internships and junior development roles where I can apply my skills in Java, Python, and cloud engineering to drive value.
+              </p>
+            </div>
+            
+            <div class="education-card">
+              <h3 class="edu-title" style="margin-bottom: 20px; font-size: 20px; border-bottom: 1px solid var(--border); padding-bottom: 8px;">Education</h3>
+              <div class="edu-item">
+                <div class="edu-title">Maharishi Markandeshwar (Deemed to be University)</div>
+                <div class="edu-subtitle">Bachelor of Technology (B.Tech) - Computer Science Engineering</div>
+                <div class="edu-meta">
+                  <span>Haryana, India</span>
+                  <span>2024 — 2028</span>
+                </div>
+                <p class="edu-desc"><strong>Current Status:</strong> 3rd Year | <strong>CGPA:</strong> 7.22 / 10</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills & Technologies</h2>
+        <div class="skills-container">
+          <!-- Row 1: Languages, Web, Database -->
+          <div class="skills-category-group">
+            
+            <!-- Programming Languages -->
+            <div class="skills-card">
+              <h3 class="skills-cat-title">
+                <span class="icon">💻</span> Programming Languages
+              </h3>
+              <div class="skills-list">
+                <div class="skill-tag">Java</div>
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">SQL</div>
+              </div>
+            </div>
+            
+            <!-- Web Technologies -->
+            <div class="skills-card">
+              <h3 class="skills-cat-title">
+                <span class="icon">🌐</span> Web Technologies
+              </h3>
+              <div class="skills-list">
+                <div class="skill-tag">HTML5</div>
+                <div class="skill-tag">CSS3</div>
+                <div class="skill-tag">JavaScript (ES6+)</div>
+              </div>
+            </div>
+
+            <!-- Database & Cloud -->
+            <div class="skills-card">
+              <h3 class="skills-cat-title">
+                <span class="icon">💾</span> Databases & Systems
+              </h3>
+              <div class="skills-list">
+                <div class="skill-tag">MySQL</div>
+                <div class="skill-tag">Spring Data JPA</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Row 2: Core Concepts, Tools, Soft Skills -->
+          <div class="skills-category-group">
+            
+            <!-- Core Concepts -->
+            <div class="skills-card">
+              <h3 class="skills-cat-title">
+                <span class="icon">🧠</span> Core Concepts
+              </h3>
+              <div class="skills-list">
+                <div class="skill-tag">Data Structures & Algorithms</div>
+                <div class="skill-tag">Object-Oriented Programming (OOP)</div>
+                <div class="skill-tag">RESTful API Design</div>
+              </div>
+            </div>
+            
+            <!-- Developer Tools -->
+            <div class="skills-card">
+              <h3 class="skills-cat-title">
+                <span class="icon">🛠️</span> Developer Tools
+              </h3>
+              <div class="skills-list">
+                <div class="skill-tag">VS Code</div>
+                <div class="skill-tag">Postman</div>
+                <div class="skill-tag">Git & GitHub</div>
+              </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skills-card">
+              <h3 class="skills-cat-title">
+                <span class="icon">🤝</span> Soft Skills
+              </h3>
+              <div class="skills-list">
+                <div class="skill-tag">Problem Solving</div>
+                <div class="skill-tag">Leadership</div>
+                <div class="skill-tag">Teamwork</div>
+                <div class="skill-tag">Time Management</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          
+          <!-- Project 1: Java REST API -->
+          <div class="glass-card project-card">
+            <div class="project-icon">
+              <!-- API Icon -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+            </div>
+            <h3 class="project-title">Java Task Management REST API</h3>
+            <div class="project-tech">
+              <span class="tech-badge">Java</span>
+              <span class="tech-badge">Spring Boot</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">Postman</span>
+            </div>
+            <ul class="project-bullets">
+              <li>Developed a RESTful backend API to manage user tasks, supporting full CRUD (Create, Read, Update, Delete) functionality.</li>
+              <li>Engineered a robust database schema using MySQL to store user data and task deadlines, ensuring efficient data retrieval.</li>
+              <li>Tested and validated API endpoints using Postman to guarantee secure request handling and proper error management.</li>
+            </ul>
+          </div>
+
+          <!-- Project 2: AI Image Classifier -->
+          <div class="glass-card project-card">
+            <div class="project-icon">
+              <!-- AI/Brain Icon -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v12"></path><path d="M8 10h8"></path></svg>
+            </div>
+            <h3 class="project-title">Cloud-Based AI Image Classifier</h3>
+            <div class="project-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Azure Custom Vision</span>
+              <span class="tech-badge">HTML/CSS/JS</span>
+            </div>
+            <ul class="project-bullets">
+              <li>Built a web-based application allowing users to upload images for real-time AI classification and analysis.</li>
+              <li>Integrated the Azure AI Custom Vision API to process images and return accurate, categorized results to the frontend.</li>
+              <li>Designed a responsive and clean user interface using HTML, CSS, and JavaScript to seamlessly connect with the Python backend.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section id="certifications">
+      <div class="container">
+        <h2 class="section-title">Certifications & Achievements</h2>
+        <div class="cert-ach-grid">
+          
+          <!-- Certifications -->
+          <!-- Certifications (Left Column) -->
+          <div class="certifications-column">
+            <h3 class="edu-title" style="margin-bottom: 25px; font-size: 22px; border-bottom: 1px solid var(--border); padding-bottom: 8px; font-family: var(--font-heading);">Professional Certifications</h3>
+            <div class="certifications-accordion">
+              
+              <!-- Cert 1: Tata Forage -->
+              <div class="cert-item glass-card" id="cert-tata">
+                <div class="cert-header">
+                  <div class="cert-badge">📊</div>
+                  <div class="cert-info">
+                    <h4 class="cert-title">GenAI Powered Data Analytics Job Simulation</h4>
+                    <span class="cert-issuer">Tata Group & Forage</span>
+                  </div>
+                  <div class="cert-date">May 2026</div>
+                  <button class="cert-toggle-btn" aria-label="Toggle Details">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                </div>
+                <div class="cert-details">
+                  <div class="cert-details-inner">
+                    <div class="cert-details-grid">
+                      <div class="cert-details-text">
+                        <p class="cert-desc">Completed practical tasks in exploratory data analysis, risk profiling, delinquency prediction with AI, and data storytelling for collections strategy.</p>
+                        <div class="cert-meta-item"><strong>Skills Covered:</strong> Exploratory Data Analysis, Risk Profiling, Predictive Modeling with AI, Business Storytelling, Collections Strategy</div>
+                        <div class="cert-meta-item"><strong>Verification Codes:</strong>
+                          <span class="code-badge">Enrolment: 5oB39go72rt53rfQC</span>
+                          <span class="code-badge">User: 6a10a0f8b70237b18b71f874</span>
+                        </div>
+                        <div class="cert-actions">
+                          <a href="https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_6a10a0f8b70237b18b71f874_1779863378325_completion_certificate.pdf" target="_blank" class="btn btn-secondary">Verify Credential</a>
+                        </div>
+                      </div>
+                      <div class="cert-details-media">
+                        <div class="cert-thumbnail-wrapper">
+                          <img src="cert_tata.png" loading="lazy" alt="Tata GenAI Job Simulation Completion Certificate" class="cert-thumbnail">
+                          <div class="thumbnail-overlay">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                            <span>Click to Zoom</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Cert 2: Deloitte Forage -->
+              <div class="cert-item glass-card" id="cert-deloitte">
+                <div class="cert-header">
+                  <div class="cert-badge">💼</div>
+                  <div class="cert-info">
+                    <h4 class="cert-title">Technology Job Simulation</h4>
+                    <span class="cert-issuer">Deloitte Australia & Forage</span>
+                  </div>
+                  <div class="cert-date">May 2026</div>
+                  <button class="cert-toggle-btn" aria-label="Toggle Details">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                </div>
+                <div class="cert-details">
+                  <div class="cert-details-inner">
+                    <div class="cert-details-grid">
+                      <div class="cert-details-text">
+                        <p class="cert-desc">Completed practical tasks in coding and software development aligned with technical analysis and client delivery standards at Deloitte.</p>
+                        <div class="cert-meta-item"><strong>Skills Covered:</strong> Coding, Software Development, System Design, Professional Communication</div>
+                        <div class="cert-meta-item"><strong>Verification Codes:</strong>
+                          <span class="code-badge">Enrolment: a85EFY32TwN4fvLEC</span>
+                          <span class="code-badge">User: 6a10a0f8b70237b18b71f874</span>
+                        </div>
+                        <div class="cert-actions">
+                          <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/udmxiyHeqYQLkTPvf_9PBTqmSxAf6zZTseP_6a10a0f8b70237b18b71f874_1779509562728_completion_certificate.pdf" target="_blank" class="btn btn-secondary">Verify Credential</a>
+                        </div>
+                      </div>
+                      <div class="cert-details-media">
+                        <div class="cert-thumbnail-wrapper">
+                          <img src="cert_deloitte.png" loading="lazy" alt="Deloitte Technology Job Simulation Completion Certificate" class="cert-thumbnail">
+                          <div class="thumbnail-overlay">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                            <span>Click to Zoom</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Cert 3: Microsoft learn -->
+              <div class="cert-item glass-card" id="cert-microsoft">
+                <div class="cert-header">
+                  <div class="cert-badge">☁️</div>
+                  <div class="cert-info">
+                    <h4 class="cert-title">Create Vision Models with Azure AI Custom Vision</h4>
+                    <span class="cert-issuer">Microsoft</span>
+                  </div>
+                  <div class="cert-date">May 2026</div>
+                  <button class="cert-toggle-btn" aria-label="Toggle Details">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                </div>
+                <div class="cert-details">
+                  <div class="cert-details-inner">
+                    <div class="cert-details-grid">
+                      <div class="cert-details-text">
+                        <p class="cert-desc">Demonstrated proficiency in configuring and training computer vision models for image classification and object detection using Azure Custom Vision AI.</p>
+                        <div class="cert-meta-item"><strong>Skills Covered:</strong> Azure Cognitive Services, Computer Vision, Deep Learning, Image Classification, Model Deployment</div>
+                        <div class="cert-meta-item"><strong>Verification:</strong> Verifiable credential badge and certificate issued via Microsoft Learn profile.</div>
+                        <div class="cert-actions">
+                          <a href="https://learn.microsoft.com/api/achievements/share/en-gb/Utkarshraj-7690/9A8P3ZCU?sharingId=ACEF192F66F17327" target="_blank" class="btn btn-secondary">Verify Credential</a>
+                        </div>
+                      </div>
+                      <div class="cert-details-media">
+                        <div class="cert-thumbnail-wrapper">
+                          <img src="cert_microsoft.png" loading="lazy" alt="Microsoft Azure Custom Vision Achievement Certificate" class="cert-thumbnail">
+                          <div class="thumbnail-overlay">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                            <span>Click to Zoom</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Cert 4: Cisco Introduction to Cybersecurity -->
+              <div class="cert-item glass-card" id="cert-cisco">
+                <div class="cert-header">
+                  <div class="cert-badge">🛡️</div>
+                  <div class="cert-info">
+                    <h4 class="cert-title">Introduction to Cybersecurity</h4>
+                    <span class="cert-issuer">Cisco Networking Academy</span>
+                  </div>
+                  <div class="cert-date">May 2026</div>
+                  <button class="cert-toggle-btn" aria-label="Toggle Details">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </button>
+                </div>
+                <div class="cert-details">
+                  <div class="cert-details-inner">
+                    <div class="cert-details-grid">
+                      <div class="cert-details-text">
+                        <p class="cert-desc">Successfully completed the curriculum covering the basics of cybersecurity threats, vulnerability assessment, cryptography, and network security.</p>
+                        <div class="cert-meta-item"><strong>Skills Covered:</strong> Cybersecurity Fundamentals, Risk Mitigation, Network Defense, Cyber Threat Analysis</div>
+                        <div class="cert-meta-item"><strong>Verification ID:</strong>
+                          <span class="code-badge">Cert ID: d7c051f9-5c2b-4927-b0c3-304ca4b74f95</span>
+                        </div>
+                        <div class="cert-actions">
+                          <a href="https://www.credly.com/badges/461f9560-c951-4fe4-a1e2-92e5b9f54b05/linked_in_profile" target="_blank" class="btn btn-secondary">Verify Badge on Credly</a>
+                        </div>
+                      </div>
+                      <div class="cert-details-media">
+                        <div class="cert-thumbnail-wrapper">
+                          <img src="cert_cisco.png" loading="lazy" alt="Cisco Networking Academy Cybersecurity Certificate" class="cert-thumbnail">
+                          <div class="thumbnail-overlay">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                            <span>Click to Zoom</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div> <!-- Close certifications-accordion -->
+          </div> <!-- Close certifications-column -->
+
+          <!-- Achievements & Activities -->
+          <div class="glass-card ach-card">
+            <h3 class="edu-title" style="margin-bottom: 25px; font-size: 22px; border-bottom: 1px solid var(--border); padding-bottom: 8px;">Key Achievements</h3>
+            <div class="ach-header">
+              <span class="ach-icon">🏆</span>
+              <h4 class="ach-title">Student Organizer</h4>
+            </div>
+            <p class="ach-role">Universumm National Youth Festival</p>
+            <p class="ach-text">
+              Coordinated and managed event logistics, oversaw volunteer student teams, and collaborated with university administration and vendors to ensure the successful execution of large-scale, multi-day university activities. Played a vital role in operations, crowd control, and schedule management for national events.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="contact-grid">
+          
+          <!-- Contact Info -->
+          <div class="contact-info-panel">
+            <h3 class="edu-title" style="font-size: 22px; border-bottom: 1px solid var(--border); padding-bottom: 8px;">Contact Information</h3>
+            <p class="contact-info-text">
+              I am open to discuss new opportunities, projects, or simply connect. Feel free to reach out through any of these channels!
+            </p>
+            <div class="contact-details-list">
+              
+              <!-- Location -->
+              <div class="contact-item">
+                <div class="contact-icon-wrapper">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">Muzaffarpur, Bihar, India</div>
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <a href="tel:+919199645061" class="contact-item">
+                <div class="contact-icon-wrapper">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Phone</div>
+                  <div class="contact-value">+91 9199645061</div>
+                </div>
+              </a>
+
+              <!-- Email -->
+              <a href="mailto:utkarshraj152006@gmail.com" class="contact-item">
+                <div class="contact-icon-wrapper">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Email</div>
+                  <div class="contact-value">utkarshraj152006@gmail.com</div>
+                </div>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/utkarsh-raj-467491321" target="_blank" class="contact-item">
+                <div class="contact-icon-wrapper">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </div>
+                <div>
+                  <div class="contact-label">LinkedIn</div>
+                  <div class="contact-value">Utkarsh Raj</div>
+                </div>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com/mr-utkarsh-git" target="_blank" class="contact-item">
+                <div class="contact-icon-wrapper">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </div>
+                <div>
+                  <div class="contact-label">GitHub</div>
+                  <div class="contact-value">mr-utkarsh-git</div>
+                </div>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="glass-card">
+            <h3 class="edu-title" style="margin-bottom: 25px; font-size: 22px; border-bottom: 1px solid var(--border); padding-bottom: 8px;">Send a Message</h3>
+            <form class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contact-name">Name</label>
+                  <input type="text" id="contact-name" class="form-control" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contact-email">Email</label>
+                  <input type="email" id="contact-email" class="form-control" placeholder="john@example.com" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-message">Message</label>
+                <textarea id="contact-message" class="form-control" placeholder="Write your message here..." required></textarea>
+              </div>
+              <button type="submit" class="submit-btn">
+                Send Message
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <a href="#home" class="footer-logo">Utkarsh Raj</a>
+      <p class="footer-text">
+        © 2026 Utkarsh Raj. All rights reserved. Created with <span class="footer-heart">❤</span> in Muzaffarpur, Bihar.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Certificate Zoom -->
+  <div id="cert-lightbox" class="lightbox-modal">
+    <span class="lightbox-close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" alt="Zoomed Certificate">
+    <div id="lightbox-caption" class="lightbox-caption"></div>
+  </div>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
